@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "dealrush",
-      "source": ".",
+      "source": "./dealrush",
       "description": "Connect Claude to your DealRush M&A workspace. Query deal status, run due diligence audits, generate deal point studies, and compare deals — all from live deal data.",
       "version": "1.0.0",
       "author": {
