@@ -1,0 +1,6 @@
+{
+  "name": "dealrush",
+  "version": "1.0.0",
+  "description": "Connect Claude to your DealRush M&A workspace. Query deal status, run due diligence audits, generate deal point studies, and compare deals — all from live deal data.",
+  "author": { "name": "DealRush" }
+}

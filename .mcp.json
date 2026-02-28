@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "dealrush": { "type": "http", "url": "https://mcp.dealrush.ai/mcp" }
+  }
+}
