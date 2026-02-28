@@ -1,0 +1,20 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "dealrush",
+  "owner": {
+    "name": "DealRush"
+  },
+  "plugins": [
+    {
+      "name": "dealrush",
+      "source": ".",
+      "description": "Connect Claude to your DealRush M&A workspace. Query deal status, run due diligence audits, generate deal point studies, and compare deals — all from live deal data.",
+      "version": "1.0.0",
+      "author": {
+        "name": "DealRush"
+      },
+      "category": "productivity",
+      "homepage": "https://github.com/ThreadedLinx/dealrush-cowork-plugin"
+    }
+  ]
+}
